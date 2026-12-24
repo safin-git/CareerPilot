@@ -394,3 +394,21 @@ Developing CareerPilot provided practical experience with:
 **Developed as:** Full-stack MERN application
 
 **Repository:** GitHub – CareerPilot
+
+
+## Screenshots
+
+### Dashboard
+![CareerPilot Dashboard](screenshots/dashboard.png)
+
+### Applications
+![Applications Page](screenshots/applications.png)
+
+### Calendar
+![Calendar](screenshots/calendar.png)
+
+### Analytics
+![Analytics](screenshots/analytics.png)
+
+### Settings
+![Settings](screenshots/settings.png)
