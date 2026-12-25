@@ -399,16 +399,22 @@ Developing CareerPilot provided practical experience with:
 ## Screenshots
 
 ### Dashboard
-![CareerPilot Dashboard](screenshots/dashboard.png)
+![CareerPilot Dashboard](screenshots/Dashboard(1).png)
+
+### Dashboard
+![CareerPilot Dashboard](screenshots/Dashboard(2).png)
 
 ### Applications
-![Applications Page](screenshots/applications.png)
+![Applications Page](screenshots/Applications.png)
+
+### Notification
+![Notification](screenshots/Notification.png)
 
 ### Calendar
-![Calendar](screenshots/calendar.png)
+![Calendar](screenshots/Calendar.png)
 
 ### Analytics
-![Analytics](screenshots/analytics.png)
+![Analytics](screenshots/Analytics.png)
 
 ### Settings
-![Settings](screenshots/settings.png)
+![Settings](screenshots/Settings.png)
